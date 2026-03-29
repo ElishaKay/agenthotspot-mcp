@@ -191,3 +191,8 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 </p>
 
 <!-- mcp-name: io.github.agenthotspot/agenthotspot-mcp -->
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/agenthotspot).
+
